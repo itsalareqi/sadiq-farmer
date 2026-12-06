@@ -1,54 +1,87 @@
-<div align="center">
-  <h1>Hamed Al-Areqi | حامد العريقي</h1>
-  <h3>Solutions Engineer • Software, AI & IoT Systems</h3>
-  <p>Bridging Hardware, Software & AI to turn real-world problems into practical, working products.</p>
+<div dir="rtl" align="right">
 
-  <p>
-    <a href="mailto:hamedalareqi@outlook.sa">
-      <img src="https://img.shields.io/badge/Email-hamedalareqi%40outlook.sa-13221C?style=for-the-badge&logo=microsoftoutlook&logoColor=D7A16D" alt="Email" />
-    </a>
-    <a href="https://linkedin.com/in/itsalareqi">
-      <img src="https://img.shields.io/badge/LinkedIn-itsalareqi-13221C?style=for-the-badge&logo=linkedin&logoColor=D7A16D" alt="LinkedIn" />
-    </a>
-    <a href="https://youtube.com/@itsalareqi">
-      <img src="https://img.shields.io/badge/YouTube-itsalareqi-13221C?style=for-the-badge&logo=youtube&logoColor=D7A16D" alt="YouTube" />
-    </a>
-    <a href="https://instagram.com/itsalareqi">
-      <img src="https://img.shields.io/badge/Instagram-itsalareqi-13221C?style=for-the-badge&logo=instagram&logoColor=D7A16D" alt="Instagram" />
-    </a>
-  </p>
+# 🌱 صديق المزارع الذكي | Sadiq Al-Muzarea
+
+**مساعد زراعي ذكي مدعوم بالذكاء الاصطناعي لمزارعي الطماطم والبطاطس في اليمن.**
+
+[![Live App](https://img.shields.io/badge/التطبيق_الحي-Vercel-236454?style=for-the-badge&logo=vercel&logoColor=white)](https://sadiq-app-flame.vercel.app/)
+[![Team](https://img.shields.io/badge/الفريق-Agri__tech-0F1E26?style=for-the-badge)](#فريق-العمل-ومساهمات-الأعضاء)
+[![Target Crops](https://img.shields.io/badge/المحاصيل-طماطم_•_بطاطس-DF7A35?style=for-the-badge)](#1-نبذة-عن-المشروع)
+
+---
+
+## 1. نبذة عن المشروع
+
+**صديق المزارع الذكي** هو تطبيق ويب تقدمي (PWA) زراعي يعتمد على تقنيات الذكاء الاصطناعي لمساعدة المزارعين في متابعة محاصيلهم، وتشخيص المشكلات الزراعية مبكراً، وتقديم التوصيات الميدانية المناسبة.
+
+يركز الإصدار الأول على محصولي **البطاطس والطماطم** في الزراعة المكشوفة في اليمن، ويهدف إلى توفير مرشد زراعي ذكي يرافق المحصول منذ لحظة تسجيله في التطبيق، ويحتفظ بسجل زراعي رقمي مستمر لحالته ومراحل نموه الفسيولوجية والمشكلات والعمليات التي مرّ بها.
+
+---
+
+## 2. المشكلة التي يعالجها المشروع
+
+يواجه مزارعو الخضروات صعوبات ميدانية متكررة أبرزها:
+- صعوبة التعرف المبكر والدقيق على الأمراض الفطرية والبكتيرية والفيروسية والآفات الحشرية ونقص العناصر الغذائية.
+- غياب التوصيات الزراعية المرتبطة بعمر المحصول الفعلي والظروف الجوية الحية في منطقة المزرعة (مثل الصقيع وموجات الحر والرطوبة العالية).
+- صعوبة توثيق تاريخ العمليات الزراعية (الرش، التسميد، الري) ومقارنة حالة المحصول الحالية بسجلاته السابقة، أو تتبع **فترة الأمان (PHI)** قبل الحصاد.
+
+---
+
+## 3. الحل المقترح
+
+يقدّم التطبيق وكيلاً زراعياً ذكياً متكاملاً يقوم بـ:
+- **تحليل صور المحاصيل:** فحص صور الأوراق والثمار المصابة التي يلتقطها المزارع مباشرة.
+- **فهم الوصف باللهجة المحلية:** الاستفادة من وصف المزارع للأعراض كتابةً أو صوتاً باللهجة اليمنية وتحويله لمصطلحات علمية دقيقة.
+- **المطابقة المرجعية الذكية:** مقارنة الأعراض بقاعدة بيانات متخصصة لأمراض وآفات واضطرابات الطماطم والبطاطس في اليمن.
+- **الربط المناخي الاستباقي:** جلب بيانات الطقس الحية ودرجات الحرارة والرطوبة والرياح حسب موقع المزرعة، وإصدار تحذيرات مبكرة قبل تفاقم الإصابة أو حدوث الصقيع.
+- **التشخيص والتوصيات العملية:** تقديم خطوات وقاية وعلاج واضحة ومختصرة تراعي قواعد السلامة (منع خلط الكالسيوم مع الفوسفور أو الكبريت، والوقاية قبل المبيد).
+- **السجل الزراعي الرقمي:** توثيق عمليات الرش والتسميد (بما في ذلك إضافة أنواع أسمدة مخصصة) والري، وحساب عدّاد فترة الأمان الغذائي تلقائياً، وربط السجل بردود المستشار الذكي.
+- **البث المباشر (صوت وكاميرا):** محادثة تفاعلية حية مع إمكانية النقر على جزء النبات في الكاميرا لتركيز الفحص المباشر.
+
+---
+
+## 4. الأدوات والتقنيات المستخدمة
+
+| المجال | التقنيات والمكونات |
+| :--- | :--- |
+| **الواجهة وتجربة المستخدم** | `HTML5`, `CSS3`, `Vanilla JavaScript`, تصميم متجاوب (PWA) يعمل على الهواتف دون اتصال (`Service Worker` + `IndexedDB`) |
+| **محرك الذكاء الاصطناعي** | نماذج اللغة والرؤية والصوت عبر وظائف خادم آمنة (`Vercel Serverless Functions` في `api/gemini.js`) |
+| **البيانات الزراعية والمناخية** | قاعدة بيانات مهيكلة للأمراض والآفات ومراحل النمو والقواعد الإرشادية ومعجم اللهجة اليمنية + بيانات الطقس الحية (`Open-Meteo API`) |
+| **التخزين والاستضافة** | `Vercel` للاستضافة السحابية، و`LocalStorage` / `IndexedDB` لحفظ بيانات الحقل والسجل الزراعي محلياً |
+
+---
+
+## 5. ما تم إنجازه حتى الآن
+
+- وضع التصور الهندسي والزراعي الأساسي للمشروع وتحديد أهدافه والفئة المستهدفة.
+- تحديد المحاصيل المستهدفة في الإصدار الأول (**البطاطس والطماطم**).
+- إعداد وبناء قاعدة البيانات الزراعية اليمنية الخاصة بالأمراض والآفات والاضطرابات الفسيولوجية ومراحل النمو.
+- صياغة القواعد الإرشادية والقيود الصحية التي تربط عمر المحصول والظروف الجوية والتسميد بالأعراض.
+- تطوير النسخة الأولية العاملة من التطبيق (`MVP`) وربطها بمحرك الذكاء الاصطناعي والطقس الحي والسجل الزراعي والبث المباشر.
+- تجهيز خطة للتجارب الميدانية بمشاركة مزارعين ومختبرين للتحقق من دقة التوصيات.
+
+---
+
+## 6. التجارب والتحقق من الحاجة
+
+يجري العمل على اختبار التطبيق ميدانياً من خلال زيارات زراعية لحقول الطماطم والبطاطس، وجمع بيانات وحالات واقعية، وتصوير الأعراض الحقلية وتسجيل عمليات التسميد والرش، ومقارنة مخرجات التطبيق بالتقييم الميداني المباشر لتحسين الدقة باستمرار.
+
+---
+
+## 7. فريق العمل ومساهمات الأعضاء (`Agri_tech`)
+
+| العضو | الدور والمساهمة في المشروع |
+| :--- | :--- |
+| **عبد الله الحرازي** | قائد الفريق والمنسق الأساسي لإدارة سير العمل وتكامل المهام |
+| **حامد العريقي** | المبرمج وحجر الأساس لبناء التطبيق وربطه بالذكاء الاصطناعي ونشره |
+| **عصمت زيد** | جمع البيانات اللازمة من قاعدة البيانات وتجهيز الملفات المطلوبة للتسليم |
+| **حسين الحبشي** | تجهيز ملفات قاعدة البيانات والمسؤول عن النزول والتجارب الميدانية |
+| **أنس السامعي** | تجهيز ومراجعة معلومات الأمراض النباتية والآفات الزراعية |
+
+---
+
+<div align="center">
+  <sub>تم تطويره بواسطة فريق <strong>Agri_tech</strong> لخدمة المزارع اليمني 🌱</sub>
 </div>
 
----
-
-### About Me
-I focus on the space between **real-world problems** and **practical technical execution**. Instead of treating hardware, software, and AI as separate worlds, I combine them to build simple, reliable systems that actually work.
-
-- **Location:** Sana'a, Yemen
-- **Focus:** Solution Design, Web & Mobile Apps, AI Automation, and Embedded/IoT Systems.
-- **Mindset:** Diagnose the problem first, choose the right tool second, ship a working MVP fast.
-
----
-
-### Core Toolkit
-
-| Domain | Technologies & Focus |
-| :--- | :--- |
-| **Software & Web** | HTML, CSS, JavaScript, Mobile App Development, Git & GitHub |
-| **AI & Automation** | AI-Powered Workflows, Prompt Engineering, Practical AI Integration |
-| **Hardware & IoT** | Arduino, ESP32, Sensors, Smart Control Systems |
-| **Engineering** | Problem Decomposition, System Architecture, MVP Prototyping |
-
----
-
-### Featured Projects
-> *Currently documenting and organizing my active builds. Check back soon or explore my repositories below!*
-
-- **Smart IoT & Control Systems** — Integrating microcontrollers (ESP32/Arduino) with practical monitoring and control interfaces.
-- **Custom Web Tools** — Lightweight, browser-based apps built to automate everyday creative and technical workflows.
-
----
-
-<div align="center">
-  <sub>Open to technical collaborations, MVP builds, and custom engineering solutions.</sub>
 </div>

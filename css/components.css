@@ -1,0 +1,1410 @@
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.chat-send-btn svg {
+  transform: scaleX(-1);
+}
+
+/* ==========================================================================
+   3. Centered Voice Recording Modal
+   ========================================================================== */
+.voice-modal {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(15, 30, 38, 0.68);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  z-index: 120;
+  animation: fadeOnly 200ms ease forwards;
+}
+
+.voice-modal-card {
+  width: 90%;
+  max-width: 400px;
+  background-color: var(--bg-card);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 18px 42px rgba(15, 30, 38, 0.28);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.voice-modal-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+.voice-pulse-ring {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: var(--danger-red);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: micPulse 1.3s infinite;
+}
+
+@keyframes micPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(201, 59, 43, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 14px rgba(201, 59, 43, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(201, 59, 43, 0);
+  }
+}
+
+.voice-status-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--text-dark);
+}
+
+.voice-transcript-box {
+  width: 100%;
+  min-height: 140px;
+  max-height: 220px;
+  overflow-y: auto;
+  padding: 13px 14px;
+  border-radius: 15px;
+  border: 1.5px solid var(--border-card);
+  background-color: var(--bg-canvas);
+  color: var(--text-dark);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.75;
+  word-wrap: break-word;
+}
+
+.voice-placeholder {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.voice-modal-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.voice-stop-btn {
+  flex: 1;
+}
+
+.voice-cancel-btn {
+  min-width: 84px;
+}
+
+/* ==========================================================================
+   Screen 3: Seasonal Agricultural Log
+   ========================================================================== */
+.log-top-bar {
+  padding-top: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.log-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.summary-mini-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: 16px;
+  padding: 11px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.summary-num {
+  font-size: clamp(16px, 4.5vw, 20px);
+  font-weight: 800;
+  color: var(--text-dark);
+}
+
+.text-green {
+  color: var(--green-primary);
+}
+
+.text-red {
+  color: var(--danger-red);
+}
+
+.timeline-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.log-entry-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: 18px;
+  padding: 13px;
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  box-shadow: var(--shadow-soft);
+}
+
+.log-cat-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cat-pesticide {
+  background-color: var(--danger-tint);
+  color: var(--danger-red);
+}
+
+.cat-fertilizer {
+  background-color: var(--green-tint);
+  color: var(--green-primary);
+}
+
+.cat-irrigation {
+  background-color: rgba(15, 30, 38, 0.08);
+  color: var(--navy-primary);
+}
+
+.cat-field {
+  background-color: var(--amber-tint);
+  color: var(--amber-accent);
+}
+
+.log-entry-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.log-entry-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 3px;
+}
+
+.log-entry-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--text-dark);
+}
+
+.log-entry-detail {
+  margin: 0 0 6px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.log-entry-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ==========================================================================
+   Bottom Navigation Bar (66px + safe-area-inset-bottom, Sliding Pill)
+   ========================================================================== */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 100%;
+  z-index: 45;
+  background-color: var(--bg-card);
+  border-top: 1px solid var(--border-card);
+  padding: 6px 10px calc(6px + env(safe-area-inset-bottom, 0px));
+  box-shadow: 0 -6px 22px rgba(15, 30, 38, 0.06);
+}
+
+.bottom-nav-inner {
+  position: relative;
+  height: calc(var(--bottomnav-h) - 12px);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+}
+
+.nav-active-pill {
+  position: absolute;
+  top: 2px;
+  right: 0;
+  width: calc(100% / 3);
+  height: calc(100% - 4px);
+  border-radius: 16px;
+  background-color: var(--green-tint);
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.nav-tab {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: inherit;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  cursor: pointer;
+  padding: 0 4px;
+  transition: color 0.2s ease;
+}
+
+.nav-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-tab.active {
+  color: var(--green-primary);
+}
+
+.nav-tab.active .nav-icon {
+  transform: scale(1.12);
+}
+
+.nav-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   Custom Bottom Sheet Modals & In-App Pickers (ZERO Browser Popups)
+   ========================================================================== */
+.sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background-color: rgba(15, 30, 38, 0.52);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  opacity: 0;
+  transition: opacity 0.24s ease;
+}
+
+.sheet-backdrop.visible {
+  opacity: 1;
+}
+
+.bottom-sheet {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 100%);
+  width: 100%;
+  max-width: 680px;
+  max-height: 90dvh;
+  z-index: 70;
+  background-color: var(--bg-card);
+  border-top-left-radius: 26px;
+  border-top-right-radius: 26px;
+  box-shadow: var(--shadow-sheet);
+  display: flex;
+  flex-direction: column;
+  transition: transform 300ms cubic-bezier(0.22, 1, 0.36, 1);
+  padding-bottom: env(safe-area-inset-bottom, 12px);
+}
+
+.bottom-sheet.nested-sheet {
+  z-index: 85;
+}
+
+.bottom-sheet.open {
+  transform: translate(-50%, 0);
+}
+
+.sheet-handle {
+  width: 40px;
+  height: 4px;
+  border-radius: 4px;
+  background-color: var(--border-card);
+  margin: 10px auto 4px;
+  flex-shrink: 0;
+}
+
+.sheet-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 16px 12px;
+  border-bottom: 1px solid var(--border-card);
+  flex-shrink: 0;
+}
+
+.sheet-close-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background-color: var(--bg-subtle);
+  color: var(--text-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.sheet-body {
+  padding: 14px 16px 24px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.form-stack > * {
+  flex-shrink: 0;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.form-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.no-margin {
+  margin: 0;
+}
+
+.form-control {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border-card);
+  background-color: var(--bg-canvas);
+  color: var(--text-dark);
+  font-family: inherit;
+  font-size: 13.5px;
+  outline: none;
+}
+
+.form-control:focus {
+  border-color: var(--green-primary);
+  background-color: #FFFFFF;
+}
+
+/* Custom In-App Picker Trigger Button (Replaces Native Select & Date Inputs) */
+.custom-picker-btn {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border-card);
+  background-color: var(--bg-canvas);
+  color: var(--text-dark);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  text-align: right;
+  cursor: pointer;
+  transition: border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.custom-picker-btn span {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.4;
+}
+
+.custom-picker-btn svg {
+  color: var(--green-primary);
+  flex-shrink: 0;
+}
+
+/* Custom In-App Option List Items */
+.option-select-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.option-choice-row {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1.5px solid var(--border-card);
+  background-color: var(--bg-canvas);
+  color: var(--text-dark);
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  text-align: right;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.option-choice-row.selected {
+  border-color: var(--green-primary);
+  background-color: var(--green-tint);
+  color: var(--green-primary);
+}
+
+.option-radio-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid var(--border-card);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.option-choice-row.selected .option-radio-dot {
+  border-color: var(--green-primary);
+  background-color: var(--green-primary);
+  color: #FFFFFF;
+}
+
+/* Custom In-App Calendar Date Picker */
+.quick-date-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cal-nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px;
+  border-radius: 14px;
+  background-color: var(--navy-primary);
+  color: var(--text-light);
+}
+
+.cal-nav-bar .icon-btn-soft {
+  background-color: var(--navy-secondary);
+  border-color: rgba(237, 241, 242, 0.14);
+  color: var(--text-light);
+}
+
+.cal-month-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--text-light);
+}
+
+.cal-weekdays-grid,
+.cal-days-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+  text-align: center;
+}
+
+.cal-weekdays-grid span {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--text-muted);
+  padding: 4px 0;
+}
+
+.cal-day-btn {
+  height: 38px;
+  border-radius: 11px;
+  border: 1px solid transparent;
+  background-color: var(--bg-canvas);
+  color: var(--text-dark);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+}
+
+.cal-day-btn.today {
+  border-color: var(--amber-accent);
+  color: var(--amber-accent);
+}
+
+.cal-day-btn.selected {
+  background-color: var(--green-primary);
+  border-color: var(--green-primary);
+  color: #FFFFFF;
+}
+
+.cal-day-btn.disabled-future {
+  opacity: 0.3;
+  pointer-events: none;
+  background-color: transparent;
+}
+
+.cal-day-empty {
+  height: 38px;
+}
+
+.cal-note {
+  text-align: center;
+  margin: 0;
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+/* Visual Crop Selection Cards */
+.crop-choice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.visual-choice-card input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.choice-card-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 12px 10px;
+  border-radius: 16px;
+  border: 1.5px solid var(--border-card);
+  background-color: var(--bg-canvas);
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.visual-choice-card input:checked + .choice-card-inner {
+  border-color: var(--green-primary);
+  background-color: var(--green-tint);
+}
+
+.choice-svg {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background-color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(15, 30, 38, 0.06);
+}
+
+.quick-variety-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.mini-pill-btn {
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-card);
+  background-color: var(--bg-card);
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.mini-pill-btn:hover {
+  border-color: var(--green-primary);
+  color: var(--green-primary);
+}
+
+/* Segmented Radio Pills */
+.segmented-group {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.seg-pill input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.seg-pill span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 38px;
+  border-radius: 11px;
+  border: 1px solid var(--border-card);
+  background-color: var(--bg-canvas);
+  color: var(--text-dark);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.seg-pill input:checked + span {
+  background-color: var(--green-primary);
+  border-color: var(--green-primary);
+  color: #FFFFFF;
+}
+
+/* Custom Salinity Toggle Switch */
+.switch-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 13px;
+  border-radius: 14px;
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-card);
+}
+
+.switch-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.custom-switch {
+  position: relative;
+  width: 48px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+.custom-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.switch-slider {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-pill);
+  background-color: #CBD5D1;
+  cursor: pointer;
+  transition: background-color 0.22s ease;
+}
+
+.switch-slider::before {
+  content: '';
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  right: 3px;
+  top: 3px;
+  border-radius: 50%;
+  background-color: #FFFFFF;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+  transition: transform 0.22s ease;
+}
+
+.custom-switch input:checked + .switch-slider {
+  background-color: var(--amber-accent);
+}
+
+.custom-switch input:checked + .switch-slider::before {
+  transform: translateX(-20px);
+}
+
+/* Governorate Selector Grid */
+.divider-label {
+  text-align: center;
+  margin: 14px 0 10px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.gov-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.gov-card-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid var(--border-card);
+  background-color: var(--bg-canvas);
+  color: var(--text-dark);
+  font-family: inherit;
+  cursor: pointer;
+  text-align: right;
+  transition: all 0.18s ease;
+}
+
+.gov-card-btn.selected {
+  border-color: var(--green-primary);
+  background-color: var(--green-tint);
+}
+
+.gov-card-btn strong {
+  font-size: 13.5px;
+  font-weight: 800;
+}
+
+.gov-card-btn span {
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+/* Operation Category Pills in Log Sheet */
+.op-type-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.op-type-pill input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.op-pill-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 13px;
+  border: 1px solid var(--border-card);
+  background-color: var(--bg-canvas);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.op-type-pill input:checked + .op-pill-box {
+  border-color: var(--green-primary);
+  background-color: var(--green-tint);
+  color: var(--green-primary);
+}
+
+/* ==========================================================================
+   Custom Floating Toast Notifications
+   ========================================================================== */
+.toast-container {
+  position: fixed;
+  top: calc(var(--topbar-h) + 10px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 28px);
+  max-width: 452px;
+  z-index: 160;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.toast-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 14px;
+  border-radius: 14px;
+  background-color: var(--navy-primary);
+  color: var(--text-light);
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 10px 26px rgba(15, 30, 38, 0.24);
+  animation: toastIn 240ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.toast-item.toast-success svg {
+  color: #4AD295;
+}
+
+.toast-item.toast-warn svg {
+  color: var(--amber-accent);
+}
+
+.toast-item.toast-error svg {
+  color: #FF6B5B;
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.font-control-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.font-step-btn {
+  flex: 1;
+  min-height: 44px;
+  font-size: 13px;
+}
+
+.font-scale-pill {
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* ==========================================================================
+   V10 — Unified Responsive Multi-Device Layout & Full Text + Icon Scaling
+   Supports Phone, iPad/Tablet, Laptop & Desktop + Clean 100%–500% Scaling
+   ========================================================================== */
+:root {
+  --text-mult: 1;
+  --icon-mult: 1;
+}
+
+/* 1. Multi-Device Responsive Containers */
+.top-bar {
+  height: auto !important;
+  min-height: var(--topbar-h);
+  padding: 8px 14px;
+  flex-wrap: wrap;
+  row-gap: 6px;
+}
+
+@media (min-width: 768px) {
+  .top-bar {
+    padding: 10px 24px;
+  }
+  .screen-body,
+  .chat-messages,
+  .chat-dock,
+  .hero-backdrop > * {
+    max-width: 1040px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .bottom-nav-inner {
+    max-width: 1040px;
+    margin: 0 auto;
+  }
+  .chat-messages {
+    padding: 18px 22px;
+  }
+  .chat-dock {
+    padding: 12px 22px 14px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+  }
+}
+
+.farm-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  align-items: start;
+}
+
+@media (min-width: 1024px) {
+  html[data-scale-tier="normal"] .farm-cards-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 400px) {
+  .weather-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+}
+
+/* 2. New Clean UI Components (AI Insights, New Chat, Font Presets) */
+.alerts-header-wrap {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.alerts-header-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.ai-refresh-btn,
+.new-chat-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-color: rgba(35, 100, 84, 0.3);
+  color: var(--green-primary);
+  background-color: var(--green-tint);
+}
+
+.ai-refresh-btn.loading {
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+.ai-summary-banner {
+  margin-bottom: 10px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(35, 100, 84, 0.10) 0%, rgba(223, 122, 53, 0.08) 100%);
+  border: 1px solid rgba(35, 100, 84, 0.22);
+  color: var(--text-dark);
+  font-weight: 700;
+}
+
+.alert-meta-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.alert-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.ask-alert-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(223, 122, 53, 0.35);
+  background-color: var(--amber-tint);
+  color: #9A4A12;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.chat-welcome-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+
+.chat-welcome-top .welcome-badge {
+  margin-bottom: 0;
+}
+
+.grounded-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background-color: var(--green-tint);
+  color: var(--green-primary);
+  font-weight: 700;
+  align-self: flex-start;
+}
+
+.msg-followup-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(86, 101, 108, 0.22);
+}
+
+.msg-followup-btn {
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(35, 100, 84, 0.22);
+  background-color: rgba(35, 100, 84, 0.04);
+  color: var(--green-primary);
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.msg-followup-btn:hover {
+  background-color: rgba(35, 100, 84, 0.11);
+  border-color: rgba(35, 100, 84, 0.45);
+}
+
+/* Font Settings Sheet Enhancements */
+.font-preview-box {
+  padding: 12px 14px;
+  border-radius: 14px;
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-card);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.font-slider-wrap {
+  padding: 4px 2px;
+}
+
+.font-range-slider {
+  width: 100%;
+  accent-color: var(--green-primary);
+  height: 8px;
+  cursor: pointer;
+}
+
+.font-presets-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.font-preset-btn {
+  padding: 8px 6px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.font-preset-btn.active {
+  background-color: var(--green-primary);
+  border-color: var(--green-primary);
+  color: #FFFFFF;
+}
+
+/* 3. Universal Text Scaling Across ALL Elements (100% -> 500%) */
+.app-title { --base-fs: 15px; }
+.card-title, .splash-title, .onboarding-title, .voice-status-title { --base-fs: 16px; }
+.hero-region { --base-fs: 17px; }
+.metric-value, .stage-stat-val, .summary-num { --base-fs: 18px; }
+.stage-stat-wide .stage-stat-val { --base-fs: 14.5px; }
+.body-text,
+.msg-bubble,
+.msg-ai,
+.msg-ai p,
+.msg-ai li,
+.msg-user,
+.advice-list,
+.advice-list li,
+.onboarding-desc,
+.voice-transcript-box,
+.voice-placeholder,
+#chatTextInput,
+.form-control { --base-fs: 14.5px; }
+.msg-ai h4,
+.alert-item-title,
+.section-mini-title,
+.phi-title,
+.log-entry-title,
+.gov-card-btn strong,
+.choice-card-inner strong,
+.cal-month-title { --base-fs: 15px; }
+.btn,
+.btn span,
+.form-label,
+.custom-picker-btn,
+.custom-picker-btn span,
+.option-choice-row,
+.option-choice-row span,
+.op-pill-box,
+.op-pill-box span,
+.seg-pill span,
+.cal-day-btn,
+.ai-summary-banner { --base-fs: 13.5px; }
+.alert-item-desc,
+.log-entry-detail,
+.hero-condition,
+.splash-subtitle,
+.toast-item,
+.onboarding-skip-btn,
+.btn-outline-sm { --base-fs: 13px; }
+.sub-label,
+.badge,
+.metric-label,
+.phi-sub,
+.quick-chip,
+.nav-label,
+.hero-eyebrow,
+.hero-action-chip,
+.location-pill,
+.share-consult-btn,
+.msg-audio-btn,
+.msg-followup-btn,
+.ask-alert-btn,
+.mini-pill-btn,
+.dialect-banner,
+.welcome-badge,
+.grounded-badge,
+.gov-card-btn span,
+.onboarding-step-label,
+.cal-weekdays-grid span { --base-fs: 12px; }
+
+.app-title,
+.card-title,
+.splash-title,
+.splash-subtitle,
+.onboarding-title,
+.onboarding-desc,
+.onboarding-step-label,
+.onboarding-skip-btn,
+.hero-eyebrow,
+.hero-region,
+.hero-condition,
+.hero-action-chip,
+.location-pill,
+.metric-label,
+.metric-value,
+.body-text,
+.sub-label,
+.badge,
+.phi-title,
+.phi-sub,
+.stage-stat-val,
+.section-mini-title,
+.advice-list,
+.advice-list li,
+.alert-item-title,
+.alert-item-desc,
+.ai-summary-banner,
+.share-consult-btn,
+.ask-alert-btn,
+.msg-audio-btn,
+.msg-followup-btn,
+.msg-bubble,
+.msg-user,
+.msg-ai,
+.msg-ai p,
+.msg-ai li,
+.msg-ai h4,
+.dialect-banner,
+.welcome-badge,
+.grounded-badge,
+.quick-chip,
+.mini-pill-btn,
+#chatTextInput,
+.voice-status-title,
+.voice-transcript-box,
+.voice-placeholder,
+.summary-num,
+.log-entry-title,
+.log-entry-detail,
+.nav-label,
+.btn,
+.btn span,
+.btn-outline-sm,
+.form-label,
+.form-control,
+.custom-picker-btn,
+.custom-picker-btn span,
+.option-choice-row,
+.option-choice-row span,
+.choice-card-inner strong,
+.seg-pill span,
+.gov-card-btn strong,
+.gov-card-btn span,
+.op-pill-box,
+.op-pill-box span,
+.cal-month-title,
+.cal-weekdays-grid span,
+.cal-day-btn,
+.toast-item {
+  font-size: calc(var(--base-fs, 14px) * var(--text-mult, 1)) !important;
+  line-height: 1.55 !important;
+}
+
+/* 4. Universal Harmonious Icon Scaling (SVG + Icon Containers) */
+.header-guide-btn svg,
+.location-pill svg,
+.hero-action-chip svg,
+.share-consult-btn svg,
+.ask-alert-btn svg,
+.msg-audio-btn svg,
+.mini-pill-btn svg,
+.dialect-banner svg,
+.welcome-badge svg {
+  width: calc(14px * var(--icon-mult, 1)) !important;
+  height: calc(14px * var(--icon-mult, 1)) !important;
+  flex-shrink: 0;
+}
+
+.metric-icon-box svg,
+.nav-icon svg,
+.chat-tool-btn svg,
+.chat-send-btn svg,
+.phi-icon-wrap svg,
+.log-cat-icon svg,
+.icon-btn-soft svg,
+.btn svg,
+.op-pill-box svg,
+.custom-picker-btn svg,
+.sheet-close-btn svg,
+.header-with-icon svg,
+.toast-item svg {
+  width: calc(19px * var(--icon-mult, 1)) !important;
+  height: calc(19px * var(--icon-mult, 1)) !important;
+  flex-shrink: 0;
+}
+
+#brandLogoSvg {
+  width: calc(28px * var(--icon-mult, 1)) !important;
+  height: calc(28px * var(--icon-mult, 1)) !important;
+}
+
+.crop-avatar svg,
+.choice-svg svg {
+  width: calc(28px * var(--icon-mult, 1)) !important;
+  height: calc(28px * var(--icon-mult, 1)) !important;
+}
+
+.header-guide-btn {
+  width: calc(32px * var(--icon-mult, 1));
+  height: calc(32px * var(--icon-mult, 1));
+}
+
+.metric-icon-box,
+.phi-icon-wrap,
+.log-cat-icon {
+  width: calc(38px * var(--icon-mult, 1));
+  height: calc(38px * var(--icon-mult, 1));
+}
+
+.crop-avatar,
+.choice-svg {
+  width: calc(46px * var(--icon-mult, 1));
+  height: calc(46px * var(--icon-mult, 1));
+}
+
+.chat-tool-btn,
+.chat-send-btn,
+.icon-btn-soft,
+.sheet-close-btn {
+  width: calc(40px * var(--icon-mult, 1));
+  height: calc(40px * var(--icon-mult, 1));
+}
+
+/* 5. Zero-Clipping Flexible Containers Across All Zoom/Font Levels */
+.location-pill {
+  height: auto !important;
+  min-height: 32px;
+  max-width: none !important;
+  padding: 5px 11px;
+}
+
+.location-pill span {
+  max-width: 170px;
+}
+
+.btn,
+.btn-primary,
+.btn-outline-sm,
+.form-control,
+.custom-picker-btn,
+.seg-pill span,
+.cal-day-btn {
+  height: auto !important;
+  min-height: 44px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+#chatTextInput {
+  min-height: calc(40px * var(--icon-mult, 1));
+  max-height: 180px;
+}
+
+.msg-bubble,
+.card,
+.empty-state-card,
+.log-entry-card,
+.alert-item,
+.recommendations-box,
+.chat-welcome-card {
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+.msg-bubble {
+  max-width: 94% !important;
+}
+
+.bottom-nav {
+  height: auto !important;
+  min-height: var(--bottomnav-h);
+}
+
+.bottom-nav-inner {
+  height: auto !important;
+  min-height: calc(var(--bottomnav-h) - 12px);
+}
+

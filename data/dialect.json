@@ -1,0 +1,206 @@
+[
+  {
+    "term": "الحريق",
+    "crop": "مشترك",
+    "scientific_meaning": "اللفحة المتأخرة (فطر Phytophthora infestans)",
+    "initial_guidance": "حرق النباتات المصابة وزراعة النباتات المقاومة، حرق بقايا المحصول السابق"
+  },
+  {
+    "term": "الحطام",
+    "crop": "مشترك",
+    "scientific_meaning": "اللفحة المتأخرة (فطر Phytophthora infestans)",
+    "initial_guidance": "حرق النباتات المصابة وزراعة النباتات المقاومة، حرق بقايا المحصول السابق"
+  },
+  {
+    "term": "اللفحه",
+    "crop": "مشترك",
+    "scientific_meaning": "اللفحة المتأخرة (فطر Phytophthora infestans)",
+    "initial_guidance": "حرق النباتات المصابة وزراعة النباتات المقاومة، حرق بقايا المحصول السابق"
+  },
+  {
+    "term": "امحوتي",
+    "crop": "طماطم",
+    "scientific_meaning": "دودة اللوز الشوكية /ثمار الطماطم (Helicoverpa armigera)",
+    "initial_guidance": "الحرث الجيد للأرض لتشميسها، النظافة الزراعية وإزالة الحشائش"
+  },
+  {
+    "term": "الجرمه",
+    "crop": "طماطم",
+    "scientific_meaning": "دودة اللوز الشوكية /ثمار الطماطم (Helicoverpa armigera)",
+    "initial_guidance": "الحرث الجيد للأرض لتشميسها، النظافة الزراعية وإزالة الحشائش"
+  },
+  {
+    "term": "الدودي",
+    "crop": "مشترك",
+    "scientific_meaning": "دودة ثمار الطماطم (Helicoverpa armigera) أو حافرة أنفاق الطماطم (Tuta absoluta) أو فراشة درنات البطاطس (Phthorimaea operculella)",
+    "initial_guidance": "الحرث الجيد للأرض لتشميسها، النظافة الزراعية وإزالة الحشائش"
+  },
+  {
+    "term": "سوسة الطماطم",
+    "crop": "طماطم",
+    "scientific_meaning": "التوتا ابسلوتا (Tuta absoluta)",
+    "initial_guidance": "التخلص من مخلفات المحصول السابق، إجراء العمليات الزراعية منها حرث وتشميس التربة"
+  },
+  {
+    "term": "الفراشة",
+    "crop": "طماطم",
+    "scientific_meaning": "التوتا ابسلوتا (Tuta absoluta)",
+    "initial_guidance": "التخلص من مخلفات المحصول السابق، إجراء العمليات الزراعية منها حرث وتشميس التربة"
+  },
+  {
+    "term": "الغفان",
+    "crop": "مشترك",
+    "scientific_meaning": "البياض الدقيقي (فطر Leveillula Taurica)",
+    "initial_guidance": "تقليم الفروع المصابة، التخلص من مخلفات النبات وحرقها"
+  },
+  {
+    "term": "المَلَح",
+    "crop": "مشترك",
+    "scientific_meaning": "البياض الدقيقي (فطر Leveillula Taurica)",
+    "initial_guidance": "تقليم الفروع المصابة، التخلص من مخلفات النبات وحرقها"
+  },
+  {
+    "term": "الذحل",
+    "crop": "مشترك",
+    "scientific_meaning": "البياض الدقيقي (فطر Leveillula Taurica)",
+    "initial_guidance": "تقليم الفروع المصابة، التخلص من مخلفات النبات وحرقها"
+  },
+  {
+    "term": "الكُلاح",
+    "crop": "مشترك",
+    "scientific_meaning": "البياض الدقيقي (فطر Leveillula Taurica)",
+    "initial_guidance": "تقليم الفروع المصابة، التخلص من مخلفات النبات وحرقها"
+  },
+  {
+    "term": "الخسعه",
+    "crop": "طماطم",
+    "scientific_meaning": "العفن الرمادي (فطر Botrytis cinerea)",
+    "initial_guidance": "اتباع دورة زراعية مناسبه، حرق مخلفات المحصول السابق"
+  },
+  {
+    "term": "الجلطه",
+    "crop": "طماطم",
+    "scientific_meaning": "أمراض الذبول (فطر Fusarium أو فطر Verticillium)",
+    "initial_guidance": "استخدام شتلات وتقاوي سليمه، تجنب زيادة استخدام النيتروجين"
+  },
+  {
+    "term": "الناقز",
+    "crop": "طماطم",
+    "scientific_meaning": "أمراض الذبول (فطر Fusarium أو فطر Verticillium)",
+    "initial_guidance": "استخدام شتلات وتقاوي سليمه، تجنب زيادة استخدام النيتروجين"
+  },
+  {
+    "term": "الكافت",
+    "crop": "طماطم",
+    "scientific_meaning": "فيروس التفاف واصفرار أوراق الطماطم (فيروس Tomato Yellow Leaf Curl virus)",
+    "initial_guidance": "جمع النباتات المصابه واتلافها لكي لاتكون مصدر عدوى في الحقل، ازاله الأعشاب التي قد تمثل مصدر عدوى"
+  },
+  {
+    "term": "الرغاف",
+    "crop": "مشترك",
+    "scientific_meaning": "العنكبوت الأحمرذو البقعتين (Tetranychus urticae)",
+    "initial_guidance": "تسميد متوازن، إزالة الأعشاب والحشائش الضارة"
+  },
+  {
+    "term": "الرميد",
+    "crop": "مشترك",
+    "scientific_meaning": "العنكبوت الأحمرذو البقعتين (Tetranychus urticae)",
+    "initial_guidance": "تسميد متوازن، إزالة الأعشاب والحشائش الضارة"
+  },
+  {
+    "term": "البصاص",
+    "crop": "مشترك",
+    "scientific_meaning": "العنكبوت الأحمرذو البقعتين (Tetranychus urticae)",
+    "initial_guidance": "تسميد متوازن، إزالة الأعشاب والحشائش الضارة"
+  },
+  {
+    "term": "الذحلة",
+    "crop": "مشترك",
+    "scientific_meaning": "العنكبوت الأحمرذو البقعتين (Tetranychus urticae)",
+    "initial_guidance": "تسميد متوازن، إزالة الأعشاب والحشائش الضارة"
+  },
+  {
+    "term": "الذهبية",
+    "crop": "مشترك",
+    "scientific_meaning": "العنكبوت الأحمرذو البقعتين (Tetranychus urticae)",
+    "initial_guidance": "تسميد متوازن، إزالة الأعشاب والحشائش الضارة"
+  },
+  {
+    "term": "الحشرة الحمراء",
+    "crop": "مشترك",
+    "scientific_meaning": "العنكبوت الأحمرذو البقعتين (Tetranychus urticae)",
+    "initial_guidance": "تسميد متوازن، إزالة الأعشاب والحشائش الضارة"
+  },
+  {
+    "term": "التَرَبة",
+    "crop": "مشترك",
+    "scientific_meaning": "العنكبوت الأحمرذو البقعتين (Tetranychus urticae)",
+    "initial_guidance": "تسميد متوازن، إزالة الأعشاب والحشائش الضارة"
+  },
+  {
+    "term": "الطاوية",
+    "crop": "مشترك",
+    "scientific_meaning": "العنكبوت الأحمرذو البقعتين (Tetranychus urticae)",
+    "initial_guidance": "تسميد متوازن، إزالة الأعشاب والحشائش الضارة"
+  },
+  {
+    "term": "العنكبوت",
+    "crop": "مشترك",
+    "scientific_meaning": "العنكبوت الأحمرذو البقعتين (Tetranychus urticae)",
+    "initial_guidance": "تسميد متوازن، إزالة الأعشاب والحشائش الضارة"
+  },
+  {
+    "term": "الموت",
+    "crop": "طماطم",
+    "scientific_meaning": "الذبول البكتيري (بكتيريا Ralstonia solanacearum)",
+    "initial_guidance": "الزراعة بالتطعيم، استخدام أصناف مقاومة"
+  },
+  {
+    "term": "اللفحة",
+    "crop": "مشترك",
+    "scientific_meaning": "اللفحة المتأخرة (فطر Phytophthora infestans)",
+    "initial_guidance": "التأكد من سلامة الدرنات، حرق بقايا المحصول السابق"
+  },
+  {
+    "term": "الخَسعة",
+    "crop": "طماطم",
+    "scientific_meaning": "العفن الرمادي (Botrytis cinerea)",
+    "initial_guidance": "حسّن التهوية خاصة في البيوت المحمية، تجنب جروح التقليم الرطبة، وأزل الثمار والأوراق المصابة فوراً."
+  },
+  {
+    "term": "الجلطة",
+    "crop": "طماطم",
+    "scientific_meaning": "أمراض الذبول الوعائي الفطري (Fusarium / Verticillium)",
+    "initial_guidance": "افحص تلون الأوعية الداخلية للساق، اقلع النباتات المصابة، ولا تفرط في التسميد النيتروجيني أو الغمر."
+  },
+  {
+    "term": "الضريب",
+    "crop": "مشترك",
+    "scientific_meaning": "الصقيع والبرد الليلي (Frost / Chilling Injury)",
+    "initial_guidance": "عند توقع انخفاض الحرارة ليلاً قرب الصفر في المرتفعات، شغّل وسائل الحماية كالتغطية أو التدفئة أو ترطيب التربة قبل الليل وتجنب الزراعة المكشوفة في ذروة الصقيع."
+  },
+  {
+    "term": "السافي",
+    "crop": "مشترك",
+    "scientific_meaning": "الرياح الجافة المحملة بالأتربة والرمال (Windburn & Sand Abrasion)",
+    "initial_guidance": "وفّر رطوبة أرضية متوازنة قبل موجات الرياح الجافة، وأقم مصدات رياح حول الحقول المكشوفة لحماية الأوراق والثمار."
+  },
+  {
+    "term": "الترديم",
+    "crop": "بطاطس",
+    "scientific_meaning": "تحضين التربة وتغطية قاعدة الساق والدرنات (Hilling / Earthing-up)",
+    "initial_guidance": "نفّذ الترديم مع العزيق الثاني (بعد 14–21 يوماً من العزيق الأول) وعند ظهور أي شقوق في التربة لمنع تعرض الدرنات للضوء واخضرارها أو إصابتها بالدودي."
+  },
+  {
+    "term": "السقيا",
+    "crop": "مشترك",
+    "scientific_meaning": "عملية الري وإدارة الرطوبة الأرضية (Irrigation)",
+    "initial_guidance": "لا تعتمد جدول أيام ثابتاً؛ افحص رطوبة التربة في منطقة الجذور باليد قبل السقيا، ووازن الري لتجنب تشقق الثمار/الدرنات أو تعفن الجذور."
+  },
+  {
+    "term": "اللبنة",
+    "crop": "مشترك",
+    "scientific_meaning": "قشرة التربة السطحية المتصلبة بعد الري أو المطر (Soil Crusting)",
+    "initial_guidance": "فكك القشرة السطحية بعزيق سطحي خفيف دون جرح الجذور لتحسين تهوية التربة وتسهيل بزوغ البادرات ونفاذ الماء."
+  }
+]
