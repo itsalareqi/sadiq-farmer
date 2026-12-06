@@ -1,11 +1,19 @@
-const CACHE_NAME = 'sadiq-almuzarea-v20-shell';
-const FONT_CACHE_NAME = 'sadiq-almuzarea-v20-fonts';
+const CACHE_NAME = 'sadiq-almuzarea-v24-shell';
+const FONT_CACHE_NAME = 'sadiq-almuzarea-v24-fonts';
 
 const CORE_SHELL = [
   '/',
   '/index.html',
-  '/style.css',
-  '/app.js',
+  '/css/base.css',
+  '/css/components.css',
+  '/css/screens-live.css',
+  '/js/config.js',
+  '/js/ui-core.js',
+  '/js/audio-tts.js',
+  '/js/farm-weather.js',
+  '/js/chat-voice-log.js',
+  '/js/live-studio.js',
+  '/js/main.js',
   '/manifest.json'
 ];
 

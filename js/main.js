@@ -51,7 +51,8 @@
         'مبيد حشري للذبابة البيضاء والمن (إيميداكلوبريد)',
         'مبيد حشري لحافرة أنفاق الطماطم (توتا أبسلوتا)',
         'مبيد عناكب وحلم (أبامكتين)',
-        'مبيد نحاسي وقائي (أوكسي كلورور النحاس)'
+        'مبيد نحاسي وقائي (أوكسي كلورور النحاس)',
+        'أخرى (اكتب اسم المبيد)'
       ]
     },
     fertilizer: {
@@ -76,7 +77,8 @@
         'ترديم',
         'تقليم',
         'تربيط دعامات',
-        'إزالة نباتات مصابة'
+        'إزالة نباتات مصابة',
+        'أخرى (اكتب اسم العملية)'
       ]
     }
   };
@@ -1078,9 +1080,15 @@
         const chosen = btn.dataset.optVal;
         hiddenInput.value = chosen;
         displaySpan.textContent = chosen;
-        if (catalogKey === 'fertilizer') {
-          const customGroup = document.getElementById('customFertilizerNameGroup');
-          const customInput = document.getElementById('customFertilizerNameInput');
+        const customConfigMap = {
+          fertilizer: { groupId: 'customFertilizerNameGroup', inputId: 'customFertilizerNameInput' },
+          pesticide: { groupId: 'customPesticideNameGroup', inputId: 'customPesticideNameInput' },
+          fieldWork: { groupId: 'customFieldWorkNameGroup', inputId: 'customFieldWorkNameInput' }
+        };
+        if (customConfigMap[catalogKey]) {
+          const cfg = customConfigMap[catalogKey];
+          const customGroup = document.getElementById(cfg.groupId);
+          const customInput = document.getElementById(cfg.inputId);
           const isOther = chosen.startsWith('أخرى');
           if (customGroup) customGroup.classList.toggle('hidden', !isOther);
           if (isOther && customInput) {
@@ -3257,8 +3265,10 @@
         document.getElementById(cat.displaySpanId).textContent = firstVal;
       });
 
-      const customFertGroup = document.getElementById('customFertilizerNameGroup');
-      if (customFertGroup) customFertGroup.classList.add('hidden');
+      ['customFertilizerNameGroup', 'customPesticideNameGroup', 'customFieldWorkNameGroup'].forEach((gid) => {
+        const grp = document.getElementById(gid);
+        if (grp) grp.classList.add('hidden');
+      });
       setDateFieldValue('log', getTodayIsoLocal());
       updateLogDynamicFields('pesticide');
       openSheet('addLogSheet');
@@ -3298,7 +3308,18 @@
       let phiDays = 0;
 
       if (category === 'pesticide') {
-        title = document.getElementById('pesticideNameValue').value;
+        const selectedPest = document.getElementById('pesticideNameValue').value;
+        if (selectedPest.startsWith('أخرى')) {
+          const customPest = (document.getElementById('customPesticideNameInput').value || '').trim();
+          if (!customPest) {
+            showToast('يرجى كتابة اسم المبيد المستخدم أولاً', 'warn');
+            document.getElementById('customPesticideNameInput').focus();
+            return;
+          }
+          title = `مبيد: ${customPest}`;
+        } else {
+          title = selectedPest;
+        }
         phiDays = Math.max(0, Number(document.getElementById('phiDaysInput').value) || 0);
         detail = `فترة الأمان المحددة: ${phiDays} يوم${notes ? ` — ${notes}` : ''}`;
       } else if (category === 'fertilizer') {
@@ -3322,7 +3343,18 @@
         title = `سقيا حقلية (رطوبة التربة: ${moisture})`;
         detail = `${amt ? `المدة/الكمية: ${amt}` : 'ري اعتيادي'}${notes ? ` — ${notes}` : ''}`;
       } else {
-        title = document.getElementById('fieldWorkValue').value;
+        const selectedField = document.getElementById('fieldWorkValue').value;
+        if (selectedField.startsWith('أخرى')) {
+          const customField = (document.getElementById('customFieldWorkNameInput').value || '').trim();
+          if (!customField) {
+            showToast('يرجى كتابة اسم العملية الحقلية أولاً', 'warn');
+            document.getElementById('customFieldWorkNameInput').focus();
+            return;
+          }
+          title = `عملية: ${customField}`;
+        } else {
+          title = selectedField;
+        }
         detail = notes || 'تم تنفيذ العملية الحقلية';
       }
 

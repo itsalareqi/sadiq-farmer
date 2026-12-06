@@ -19,7 +19,9 @@
   <link rel="shortcut icon" href="/favicon.ico" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/screens-live.css" />
 </head>
 <body>
   <div class="app-shell">
@@ -936,7 +938,7 @@
           </label>
         </div>
 
-        <!-- 1. Pesticide Fields (Custom In-App Option Picker) -->
+        <!-- 1. Pesticide Fields (Custom In-App Option Picker + Custom "Other" Input) -->
         <div id="logFields-pesticide" class="dynamic-op-fields form-stack">
           <div class="form-group">
             <label class="form-label">المبيد / المرض المستهدف</label>
@@ -947,6 +949,11 @@
                 <polyline points="6 9 12 15 18 9" />
               </svg>
             </button>
+          </div>
+
+          <div id="customPesticideNameGroup" class="form-group hidden">
+            <label for="customPesticideNameInput" class="form-label">اكتب اسم المبيد المستخدم</label>
+            <input type="text" id="customPesticideNameInput" class="form-control" placeholder="مثال: مبيد فطري نحاسي أو مبيد عناكب خاص" />
           </div>
 
           <div class="form-group">
@@ -961,7 +968,7 @@
           </div>
         </div>
 
-        <!-- 2. Fertilizer Fields (Custom In-App Option Picker) -->
+        <!-- 2. Fertilizer Fields (Custom In-App Option Picker + Custom "Other" Input) -->
         <div id="logFields-fertilizer" class="dynamic-op-fields form-stack hidden">
           <div class="form-group">
             <label class="form-label">نوع السماد</label>
@@ -972,6 +979,11 @@
                 <polyline points="6 9 12 15 18 9" />
               </svg>
             </button>
+          </div>
+
+          <div id="customFertilizerNameGroup" class="form-group hidden">
+            <label for="customFertilizerNameInput" class="form-label">اكتب اسم السماد المستخدم</label>
+            <input type="text" id="customFertilizerNameInput" class="form-control" placeholder="مثال: سلفات البوتاسيوم أو سماد عضوي متحلل" />
           </div>
 
           <div class="form-group">
@@ -1006,7 +1018,7 @@
           </div>
         </div>
 
-        <!-- 4. Field Operation Fields (Custom In-App Option Picker) -->
+        <!-- 4. Field Operation Fields (Custom In-App Option Picker + Custom "Other" Input) -->
         <div id="logFields-field" class="dynamic-op-fields form-stack hidden">
           <div class="form-group">
             <label class="form-label">نوع العملية الحقلية</label>
@@ -1017,6 +1029,11 @@
                 <polyline points="6 9 12 15 18 9" />
               </svg>
             </button>
+          </div>
+
+          <div id="customFieldWorkNameGroup" class="form-group hidden">
+            <label for="customFieldWorkNameInput" class="form-label">اكتب اسم العملية الحقلية</label>
+            <input type="text" id="customFieldWorkNameInput" class="form-control" placeholder="مثال: تعشيب يدوي أو فتح قنوات صرف" />
           </div>
         </div>
 
@@ -1352,6 +1369,12 @@
     <div id="toastContainer" class="toast-container" aria-live="polite"></div>
   </div>
 
-  <script src="app.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/ui-core.js"></script>
+  <script src="js/audio-tts.js"></script>
+  <script src="js/farm-weather.js"></script>
+  <script src="js/chat-voice-log.js"></script>
+  <script src="js/live-studio.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
